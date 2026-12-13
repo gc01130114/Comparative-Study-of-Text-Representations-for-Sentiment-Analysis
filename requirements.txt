@@ -1,0 +1,9 @@
+pyspark>=3.4
+torch
+transformers
+sentence-transformers
+kagglehub
+numpy
+pandas
+matplotlib
+psutil

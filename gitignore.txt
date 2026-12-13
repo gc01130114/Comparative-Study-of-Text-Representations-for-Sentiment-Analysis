@@ -1,0 +1,23 @@
+# Credentials - never commit
+kaggle.json
+.kaggle/
+.env
+
+# Large data and caches
+*.csv.zip
+*.zip
+IMDB Dataset.csv
+glove*.txt
+*.vec
+work/
+work_quick/
+spark-warehouse/
+*.parquet/
+
+# Keep the small result files
+!results/*.csv
+
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
